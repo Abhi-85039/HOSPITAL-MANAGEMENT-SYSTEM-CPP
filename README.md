@@ -10,7 +10,7 @@ A simple C++ application for hospital patient management using linked queues. Fe
 ## How to Run
 - Compile with a C++ compiler (e.g., g++ hospital_management.cpp -o hospital).
 - Run the executable.
-
+- This code is optimized for windows.
 ## Technologies
 - C++ (STL, structs, classes).
 
